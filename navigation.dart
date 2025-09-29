@@ -21,7 +21,6 @@ class _MainNavigationPageState extends State {
         controller: _pageController,
         children: [
           AboutPage(),
-          ProjectsPage(),
           HomePage(),
           GalleryPage(),
           ContactPage(),
@@ -43,7 +42,7 @@ class _MainNavigationPageState extends State {
         items: [
           BottomNavigationBarItem(icon: Icon(Icons.person), label: 'About Us'),
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
-          BottomNavigationBarItem(icon: Icon(Icons.photo_library), label: 'Announcement'),
+          BottomNavigationBarItem(icon: Icon(Icons.photo_library), label: 'Gallery'),
 
         ],
       ),
@@ -66,4 +65,5 @@ class _MainNavigationPageState extends State {
     _pageController.dispose();
     super.dispose();
   }
+
 }
